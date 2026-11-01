@@ -1,0 +1,15 @@
+{
+  "kitName": "Kit Example",
+  "version": "1.0.0",
+  "enabled": true,
+  "allowedGameOwners": [
+    {
+      "type": "User",
+      "id": 123456789
+    },
+    {
+      "type": "Group",
+      "id": 987654321
+    }
+  ]
+}
