@@ -1,15 +1,3 @@
-{
-  "kitName": "Kit Example",
-  "version": "1.0.0",
-  "enabled": true,
-  "allowedGameOwners": [
-    {
-      "type": "User",
-      "id": 123456789
-    },
-    {
-      "type": "Group",
-      "id": 987654321
-    }
-  ]
-}
+git clone https://github.com/caomod2077/Deobfuscator-Luraph-V15.git
+cd Deobfuscator-Luraph-V15
+npm install
